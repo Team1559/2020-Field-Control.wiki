@@ -1,0 +1,1 @@
+Uses an Arduino and a color sensor to function as the field would during a match
